@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Arabic Text-to-Speech",
+  "description": "A web application that converts a provided Arabic text into speech using Google's Gemini API. The app showcases the capabilities of the 'gemini-2.5-flash-preview-tts' model.",
+  "requestFramePermissions": []
+}
